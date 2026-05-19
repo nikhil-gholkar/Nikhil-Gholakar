@@ -21,7 +21,7 @@ const skills: Skill[] = [
 ];
 
 export default function About() {
-  const cardTransition = { type: "spring", stiffness: 300, damping: 20 };
+  const cardTransition = { type: "spring" as const, stiffness: 300, damping: 20 };
 
   return (
     <section

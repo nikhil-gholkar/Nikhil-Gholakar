@@ -51,7 +51,7 @@ export default function Navbar() {
         <motion.div 
           initial={{ y: 50, opacity: 0 }}
           animate={{ y: 0, opacity: 1 }}
-          transition={{ type: "spring", stiffness: 260, damping: 20 }}
+          transition={{ type: "spring" as const, stiffness: 260, damping: 20 }}
           className="flex items-end gap-4 px-6 py-3 rounded-2xl border border-white/10 bg-bg-secondary/40 backdrop-blur-xl shadow-[0_0_50px_rgba(112,0,255,0.15)] relative group"
         >
           {/* Subtle dock glow reflection */}
