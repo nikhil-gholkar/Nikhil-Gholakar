@@ -49,7 +49,7 @@ export default function Hero() {
           {/* Image container */}
           <div className="relative h-40 w-40 sm:h-48 sm:w-48 rounded-full overflow-hidden border-2 border-white/20 bg-bg-secondary bg-cover bg-center">
             <img 
-              src="/src/assets/avatar.jpg" 
+              src="/avatar.jpg" 
               alt="Developer Profile" 
               className="h-full w-full object-cover transform scale-105 group-hover:scale-110 transition duration-500"
               onError={(e) => {
