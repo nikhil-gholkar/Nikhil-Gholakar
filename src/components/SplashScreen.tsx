@@ -39,7 +39,7 @@ export default function SplashScreen({ onComplete }: { onComplete: () => void })
 
     // 2. Safe Sequential Log Printing Logic
     let currentLogIndex = 0;
-    let logTimeout: NodeJS.Timeout;
+    let logTimeout: any;
 
     const printLogs = () => {
       // CRITICAL GUARD: Only print if the item actually exists in bootLogs
